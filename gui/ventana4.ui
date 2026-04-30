@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>518</width>
+    <height>441</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #FFF5F7; /* fondo rosa muy claro */
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;;
+    font-size: 14px;
+}
+
+/* Etiquetas */
+QLabel {
+    color: #6B4C5A; /* rosa oscuro elegante */
+    font-weight: 500;
+}
+
+/* Campos de texto */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #F2C6D2;
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: #4A3A3F;
+}
+
+QLineEdit:focus {
+    border: 1.5px solid #E89AB0;
+    background-color: #FFFDFE;
+}
+
+/* Botones */
+QPushButton {
+    background-color: #F8C8D8; /* rosita principal */
+    border: none;
+    border-radius: 10px;
+    padding: 8px 14px;
+    color: #5A3E47;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #F4AFC4;
+}
+
+QPushButton:pressed {
+    background-color: #E89AB0;
+}
+
+/* Botón deshabilitado */
+QPushButton:disabled {
+    background-color: #EAD4DB;
+    color: #A08A92;
+}</string>
+  </property>
+  <widget class="QPushButton" name="boton_caso1">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>30</y>
+     <width>93</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Caso 1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_caso4">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>150</y>
+     <width>93</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Caso 4</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_caso2">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>70</y>
+     <width>93</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Caso 2</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_caso3">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>110</y>
+     <width>93</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Caso 3</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>200</y>
+     <width>55</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>xk</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_xk">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>200</y>
+     <width>191</width>
+     <height>31</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="boton_calcular">
+   <property name="geometry">
+    <rect>
+     <x>120</x>
+     <y>270</y>
+     <width>121</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Calcular</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>30</y>
+     <width>55</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>yk</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_yk">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>30</y>
+     <width>121</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>70</y>
+     <width>55</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>sig</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_sig">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>70</y>
+     <width>171</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_6">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>110</y>
+     <width>55</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>upi</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_upi">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>110</y>
+     <width>151</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_8">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>150</y>
+     <width>55</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>lpi</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_lpi">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>150</y>
+     <width>151</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
